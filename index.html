@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotaract Karunya app</title>
+<meta name="description" content="Download the Android app for the Rotaract Club of Karunya University.">
+<meta name="theme-color" content="#7F1022">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap">
+<style>
+:root{--red:#7F1022;--glow:#A31D30;--deep:#4E0814;--gold:#E8C88A;--ink:#1A1718;--muted:#5F5859;--soft:#F8F6F3;--line:#E7E1DA}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.6 "Libre Franklin",system-ui,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+.hero{background:radial-gradient(60rem 40rem at 72% 45%,var(--glow),var(--red));color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-block:40px 56px}
+.logo{display:block;height:64px;margin-left:-6px}
+h1{font-size:clamp(2.3rem,5.2vw,3.6rem);line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:56px 0 18px;text-wrap:balance}
+.lead{font-size:1.12rem;max-width:34em;color:#F6E7E8}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#2B1208;font-weight:700;font-size:1.08rem;text-decoration:none;padding:16px 26px;border-radius:14px;transition:background .15s}
+.btn:hover{background:#F3DAA8}
+.btn svg{width:22px;height:22px}
+.meta{font-size:.95rem;color:#F0D9DB;line-height:1.45}
+.phone{justify-self:center;width:min(290px,74vw);border-radius:40px;background:#150A0C;padding:9px;box-shadow:0 24px 60px #2a030a80}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:390/844;border-radius:32px}
+
+section{padding:72px 0}
+h2{font-size:1.75rem;letter-spacing:-.015em;line-height:1.2;margin-bottom:28px}
+.split{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:start}
+ol{list-style:none;padding:0;counter-reset:n;display:grid;gap:26px}
+ol li{counter-increment:n;display:grid;grid-template-columns:40px 1fr;gap:4px 16px}
+ol li::before{content:counter(n);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:grid;place-items:center}
+ol strong{font-size:1.08rem;align-self:center}
+ol span{grid-column:2;color:var(--muted)}
+.qr{background:var(--soft);border-radius:20px;padding:28px;text-align:center}
+.qr img{width:168px;height:168px;display:block;margin:0 auto 16px}
+.qr p{color:var(--muted);font-size:.98rem}
+
+.news{background:var(--soft)}
+.rel{display:grid;grid-template-columns:150px 1fr;gap:8px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.rel b{font-size:1.1rem}
+.rel time{display:block;color:var(--muted);font-size:.95rem}
+.rel ul{padding-left:1.1em}
+footer{padding:32px 0 44px;color:var(--muted);font-size:.95rem}
+
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;gap:44px;padding-block:28px 44px}
+  .logo{height:54px}
+  h1{margin-top:36px}
+  .btn{width:100%;justify-content:center}
+  section{padding:52px 0}
+  .split{grid-template-columns:1fr;gap:40px}
+  .qr{display:none}
+  .rel{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <img class="logo" src="assets/logo-white.svg" alt="Rotaract Club of Karunya University">
+      <h1>Your club, in one place</h1>
+      <p class="lead">The app for the Rotaract Club of Karunya University. Soon you will use it to follow events and mark attendance. Try each new version here as we build it.</p>
+      <div class="get">
+        <a class="btn" id="download" href="https://github.com/sms32/rotaract-karunya/releases/latest/download/rotaract-karunya.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>
+          Download APK
+        </a>
+        <p class="meta"><span id="version">Test version</span><br>For Android 7 and newer</p>
+      </div>
+    </div>
+    <div class="phone">
+      <picture>
+        <source srcset="assets/welcome.webp" media="(prefers-reduced-motion: reduce)">
+        <img src="assets/intro.webp" width="390" height="844" alt="The app's opening animation, ending on its welcome screen">
+      </picture>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>How to install</h2>
+        <ol>
+          <li><strong>Download the APK on your phone</strong><span>If your browser warns you about this type of file, choose to keep it.</span></li>
+          <li><strong>Open the downloaded file</strong><span>Android may ask you to allow installs from your browser. Turn that on, then go back.</span></li>
+          <li><strong>Tap Install</strong><span>For later versions, install over the app you already have. You do not need to remove it first.</span></li>
+        </ol>
+      </div>
+      <div class="qr">
+        <img src="assets/qr.svg" alt="QR code for this page">
+        <p>On a computer? Scan this with your phone to open the page there.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="news">
+    <div class="wrap">
+      <h2>What’s new</h2>
+      <div id="releases"></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Rotaract Club of Karunya University. This is a test version for club members, so some features are not ready yet.</div></footer>
+
+<script>
+fetch('releases.json', {cache: 'no-cache'}).then(r => r.json()).then(list => {
+  const latest = list[0];
+  document.getElementById('download').href = latest.url;
+  document.getElementById('version').textContent = `Version ${latest.version}, ${latest.size}`;
+  const box = document.getElementById('releases');
+  for (const r of list) {
+    const row = document.createElement('div');
+    row.className = 'rel';
+    const head = document.createElement('div');
+    const b = document.createElement('b');
+    b.textContent = r.version;
+    const t = document.createElement('time');
+    t.dateTime = r.date;
+    t.textContent = new Date(r.date + 'T00:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric'});
+    head.append(b, t);
+    const ul = document.createElement('ul');
+    for (const n of r.notes) ul.append(Object.assign(document.createElement('li'), {textContent: n}));
+    row.append(head, ul);
+    box.append(row);
+  }
+}).catch(() => document.querySelector('.news').remove());
+</script>
+</body>
+</html>
