@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.3.0",
+    "date": "2026-12-14",
+    "size": "34 MB",
+    "url": "https://github.com/sms32/rotaract-karunya/releases/download/v0.3.0/rotaract-karunya.apk",
+    "notes": [
+      "New dark and light themes, with a switch on the Profile page",
+      "Try signing in as a student, board member, admin or superadmin, all with made-up people",
+      "Register number check with 5 tries, and login help from the board",
+      "Add board members and choose who can take attendance"
+    ]
+  },
+  {
     "version": "0.2.0",
     "date": "2026-12-13",
     "size": "29 MB",
