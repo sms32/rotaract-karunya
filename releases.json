@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.5.0",
+    "date": "2026-12-14",
+    "size": "36 MB",
+    "url": "https://github.com/sms32/rotaract-karunya/releases/download/v0.5.0/rotaract-karunya.apk",
+    "notes": [
+      "First version with real Karunya Google sign-in and the club's own database",
+      "Made-up people are gone, so the board sets up the student list first"
+    ]
+  },
+  {
     "version": "0.4.0",
     "date": "2026-12-14",
     "size": "35 MB",
