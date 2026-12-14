@@ -1,5 +1,16 @@
 [
   {
+    "version": "0.4.0",
+    "date": "2026-12-14",
+    "size": "35 MB",
+    "url": "https://github.com/sms32/rotaract-karunya/releases/download/v0.4.0/rotaract-karunya.apk",
+    "notes": [
+      "Upload the student list from an Excel file and check every change before it is saved",
+      "Add, change, search and remove single students",
+      "Still a test version with made-up people"
+    ]
+  },
+  {
     "version": "0.3.0",
     "date": "2026-12-14",
     "size": "34 MB",
